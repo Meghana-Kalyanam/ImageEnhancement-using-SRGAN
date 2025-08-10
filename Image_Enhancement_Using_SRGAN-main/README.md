@@ -39,8 +39,7 @@ This project leverages **Real-ESRGAN** and **SRGAN (Super-Resolution Generative 
 
 ### 1️⃣ Clone the Repo
 ```bash
-git clone https://github.com/sandeepreddy31/Image_Enhancement_Using_SRGAN.git
-cd Image_Enhancement_Using_SRGAN
+git clone [https://github.com/Meghana-Kalyanam/ImageEnhancement-using-SRGAN/edit/master/Image_Enhancement_Using_SRGAN]
 ````
 
 ### 2️⃣ Create and Activate Virtual Environment
@@ -116,11 +115,7 @@ PRs and forks are welcome! If you have ideas for improvement, feel free to open 
 
 ---
 
-## 📜 License
 
-MIT © [Sandeep Reddy](https://github.com/sandeepreddy31)
-
----
 
 ## 🙌 Acknowledgments
 
